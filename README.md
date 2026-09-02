@@ -79,8 +79,4 @@ This project changed how I approach ML problems.
 
 The hardest part was deciding what the prediction problem should actually look like, making sure the model only had access to information available at the time of prediction, and figuring out whether the patterns it learned made sense.
 
-It made me much more interested in building ML systems around real-world problems rather than treating model accuracy as the end goal.
-
-
-
-`paper.pdf`**Nonlinear Balance Sheet Fragility and the Prediction of Short-Horizon Liquidity Stress**
+It made me much more interested in building ML systems around real-world problems.
