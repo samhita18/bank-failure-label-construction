@@ -1,7 +1,4 @@
-# liquidity-stress-research
 # Predicting Short-Horizon Liquidity Stress
-
-## The best thing I've built
 
 The best thing I've built is a machine-learning based early-warning system for predicting liquidity stress in banks one quarter before it happens.
 
