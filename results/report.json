@@ -1,0 +1,59 @@
+{
+  "measurement_date": "2006-12-31",
+  "sample": {
+    "filing": 7922,
+    "stress_computable": 7761,
+    "resolved_before_start": 1,
+    "analysis": 7760,
+    "stress_events": 240,
+    "failures": 275
+  },
+  "thresholds": {
+    "d_liq_p10": -0.03427248701663972,
+    "liq_p75": 0.3774996373245564,
+    "d_ltd_p90": 0.05908390016758506,
+    "ltd_p40": 0.7326044467557694,
+    "dep_growth_p10": -0.03692642217723439,
+    "log_dep_p75": 12.155354185890872
+  },
+  "stress_AP_GB_minus_additive": {
+    "diff": 0.0019063879062472255,
+    "ci95": [
+      -0.007347944678428064,
+      0.012869361404611371
+    ]
+  },
+  "stress_modal_params": {
+    "Random forest": {
+      "max_depth": 4,
+      "min_samples_leaf": 5
+    },
+    "Gradient boosting": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "max_iter": 100,
+      "min_samples_leaf": 20
+    }
+  },
+  "stress_largest_liquidity_step": 0.41887355415721983,
+  "failure_AP_GB_minus_additive": {
+    "diff": 0.004783727929133855,
+    "ci95": [
+      -0.00759765313944394,
+      0.016293388338883497
+    ]
+  },
+  "failure_modal_params": {
+    "Random forest": {
+      "max_depth": 4,
+      "min_samples_leaf": 25
+    },
+    "Gradient boosting": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "max_iter": 100,
+      "min_samples_leaf": 20
+    }
+  },
+  "failure_largest_liquidity_step": 0.6847589801792753
+}

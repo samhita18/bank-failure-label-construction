@@ -1,0 +1,95 @@
+[23:22:53] Loading Call Report bulk files
+[23:23:09]   raw panel: 199,892 bank-quarters, 9,799 institutions, 2001-03-31 .. 2007-03-31 (24 quarters)
+[23:23:09]   FDIC failure records: 3,042
+[23:23:10]   sample: {'filing': 7922, 'stress_computable': 7761, 'resolved_before_start': 1, 'analysis': 7760, 'stress_events': 240, 'failures': 275}
+[23:23:10]   frozen thresholds: {'d_liq_p10': -0.0343, 'liq_p75': 0.3775, 'd_ltd_p90': 0.0591, 'ltd_p40': 0.7326, 'dep_growth_p10': -0.0369, 'log_dep_p75': 12.1554}
+[23:23:10] Table 4
+                              Constructed stress indicator  FDIC failure 2008-2010
+Brokered deposits / deposits                        0.5799                  0.7569
+Liquid assets ratio                                 0.6277                  0.7311
+Loan-to-deposit                                     0.6245                  0.7137
+Tier 1 risk-based                                   0.5257                  0.6803
+Log total assets                                    0.5670                  0.6511
+Equity ratio                                        0.5186                  0.5390
+Tier 1 leverage                                     0.5373                  0.5355
+Return on assets                                    0.5528                  0.5279
+Allowance / loans                                   0.5229                  0.5099
+[23:23:10] Nested CV for Constructed stress indicator: 240 events (3.09%)
+[23:23:31]     seed 0 fold 1/5 done
+[23:23:52]     seed 0 fold 2/5 done
+[23:24:12]     seed 0 fold 3/5 done
+[23:24:31]     seed 0 fold 4/5 done
+[23:24:52]     seed 0 fold 5/5 done
+[23:25:14]     seed 1 fold 1/5 done
+[23:25:35]     seed 1 fold 2/5 done
+[23:25:56]     seed 1 fold 3/5 done
+[23:26:18]     seed 1 fold 4/5 done
+[23:26:38]     seed 1 fold 5/5 done
+[23:26:57]     seed 2 fold 1/5 done
+[23:27:20]     seed 2 fold 2/5 done
+[23:27:41]     seed 2 fold 3/5 done
+[23:28:03]     seed 2 fold 4/5 done
+[23:28:24]     seed 2 fold 5/5 done
+[23:28:45]     seed 3 fold 1/5 done
+[23:29:08]     seed 3 fold 2/5 done
+[23:29:29]     seed 3 fold 3/5 done
+[23:29:49]     seed 3 fold 4/5 done
+[23:30:09]     seed 3 fold 5/5 done
+[23:30:29]     seed 4 fold 1/5 done
+[23:30:50]     seed 4 fold 2/5 done
+[23:31:10]     seed 4 fold 3/5 done
+[23:31:30]     seed 4 fold 4/5 done
+[23:31:52]     seed 4 fold 5/5 done
+[23:31:57]   largest step of boosted surface along liquidity: 0.4189 (frozen liq gate 0.3775)
+[23:31:57] Nested CV for FDIC failure 2008-2010: 275 events (3.54%)
+[23:32:17]     seed 0 fold 1/5 done
+[23:32:35]     seed 0 fold 2/5 done
+[23:32:55]     seed 0 fold 3/5 done
+[23:33:15]     seed 0 fold 4/5 done
+[23:33:36]     seed 0 fold 5/5 done
+[23:33:56]     seed 1 fold 1/5 done
+[23:34:16]     seed 1 fold 2/5 done
+[23:34:37]     seed 1 fold 3/5 done
+[23:34:57]     seed 1 fold 4/5 done
+[23:35:16]     seed 1 fold 5/5 done
+[23:35:35]     seed 2 fold 1/5 done
+[23:35:55]     seed 2 fold 2/5 done
+[23:36:15]     seed 2 fold 3/5 done
+[23:36:35]     seed 2 fold 4/5 done
+[23:36:55]     seed 2 fold 5/5 done
+[23:37:12]     seed 3 fold 1/5 done
+[23:37:32]     seed 3 fold 2/5 done
+[23:37:49]     seed 3 fold 3/5 done
+[23:38:08]     seed 3 fold 4/5 done
+[23:38:24]     seed 3 fold 5/5 done
+[23:38:42]     seed 4 fold 1/5 done
+[23:39:03]     seed 4 fold 2/5 done
+[23:39:24]     seed 4 fold 3/5 done
+[23:39:45]     seed 4 fold 4/5 done
+[23:40:03]     seed 4 fold 5/5 done
+[23:40:08]   largest step of boosted surface along liquidity: 0.6848 (frozen liq gate 0.3775)
+[23:40:08] Table 5
+                        Outcome              Model     AUC   AUPRC   Brier  Calib. slope  Recall @ 0.05
+0  Constructed stress indicator     Additive logit  0.6859  0.0543  0.0298        0.9707         0.2583
+1  Constructed stress indicator     Extended logit  0.6826  0.0567  0.0296        0.9278         0.3125
+2  Constructed stress indicator      Random forest  0.7042  0.0635  0.0295        1.1065         0.2125
+3  Constructed stress indicator  Gradient boosting  0.6830  0.0562  0.0297        0.7666         0.3625
+4        FDIC failure 2008-2010     Additive logit  0.7557  0.0936  0.0332        0.9824         0.6145
+5        FDIC failure 2008-2010     Extended logit  0.7606  0.0964  0.0332        0.9566         0.5891
+6        FDIC failure 2008-2010      Random forest  0.7635  0.0959  0.0330        1.0016         0.6436
+7        FDIC failure 2008-2010  Gradient boosting  0.7647  0.0984  0.0330        0.9200         0.6109
+[23:40:08] Table 6
+                         Outcome                            Comparison    dAUC      SE       Z       p
+0   Constructed stress indicator     Extended logit vs. Additive logit -0.0033  0.0073 -0.4555  0.6487
+1   Constructed stress indicator      Random forest vs. Additive logit  0.0184  0.0121  1.5172  0.1292
+2   Constructed stress indicator  Gradient boosting vs. Additive logit -0.0028  0.0124 -0.2295  0.8185
+3   Constructed stress indicator      Random forest vs. Extended logit  0.0217  0.0132  1.6385  0.1013
+4   Constructed stress indicator  Gradient boosting vs. Extended logit  0.0005  0.0136  0.0353  0.9718
+5   Constructed stress indicator   Gradient boosting vs. Random forest -0.0212  0.0064 -3.3162  0.0009
+6         FDIC failure 2008-2010     Extended logit vs. Additive logit  0.0049  0.0037  1.3082  0.1908
+7         FDIC failure 2008-2010      Random forest vs. Additive logit  0.0078  0.0064  1.2162  0.2239
+8         FDIC failure 2008-2010  Gradient boosting vs. Additive logit  0.0090  0.0068  1.3105  0.1900
+9         FDIC failure 2008-2010      Random forest vs. Extended logit  0.0028  0.0054  0.5317  0.5949
+10        FDIC failure 2008-2010  Gradient boosting vs. Extended logit  0.0041  0.0060  0.6752  0.4996
+11        FDIC failure 2008-2010   Gradient boosting vs. Random forest  0.0012  0.0049  0.2468  0.8050
+[23:40:08] Done. Outputs in results/
